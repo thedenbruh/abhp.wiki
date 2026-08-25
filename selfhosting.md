@@ -12,4 +12,6 @@ this project is easy. All what you wanna get is GameMaker 8.2 [https://gm82.cher
 
  and.. if you wanna use your own assets, you can get PHP (or other web hosting applications which allow you to host such stuff).
  MySQL or database hosting software is NOT required as [abhr.php] file itself works as an local asset router.
+
+ High Resolution Timer Extension: https://drive.google.com/file/d/1giskXY5HNwhwolxROyZhXkMHBiIa93AB/view?usp=sharing
 </pre>
